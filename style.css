@@ -21,5 +21,8 @@ ul, ol { list-style: none; }
 summary { cursor: pointer; padding: 8px 0; margin-bottom: 8px; }
 #patient-info { font-weight: 700; margin-bottom: 16px; }
 #records li { border-top: 1px solid #cfdadd; padding: 8px 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+button.sub { background: #fff; color: #1f5663; border: 1px solid #1f5663; margin: 8px 0; }
+#cancel-edit { background: #fff; color: #1f2a30; border: 1px solid #9fb0b6; }
+#records details p { background: #f4f7f8; padding: 8px; margin-bottom: 8px; }
 #message { text-align: center; padding: 8px; }
 @media (max-width: 700px) { main { grid-template-columns: 1fr; } }
