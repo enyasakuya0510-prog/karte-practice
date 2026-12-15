@@ -1,0 +1,25 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #f4f7f8; color: #1f2a30; line-height: 1.7;
+       font-family: "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif; }
+[hidden] { display: none !important; }
+header { background: #1f5663; color: #fff; padding: 16px 24px; }
+h1 { font-size: 1.4rem; }
+h2 { font-size: 1.15rem; margin-bottom: 16px; }
+h3 { font-size: 1rem; margin: 32px 0 8px; }
+main { display: grid; grid-template-columns: 320px 1fr; gap: 24px; max-width: 960px; margin: 0 auto; padding: 24px 16px; }
+section { background: #fff; border: 1px solid #cfdadd; border-radius: 8px; padding: 16px; }
+label { display: block; margin-bottom: 16px; font-size: .9rem; }
+input, textarea { display: block; width: 100%; min-height: 44px; padding: 8px; font: inherit;
+                  border: 1px solid #9fb0b6; border-radius: 4px; }
+button { min-height: 44px; padding: 8px 16px; font: inherit; border: 0; border-radius: 4px;
+         background: #1f5663; color: #fff; cursor: pointer; }
+ul, ol { list-style: none; }
+#patients { margin-bottom: 16px; }
+#patients button { width: 100%; text-align: left; background: #fff; color: inherit;
+                   border-bottom: 1px solid #cfdadd; border-radius: 0; }
+#patients button[aria-pressed="true"] { background: #dcebee; font-weight: 700; }
+summary { cursor: pointer; padding: 8px 0; margin-bottom: 8px; }
+#patient-info { font-weight: 700; margin-bottom: 16px; }
+#records li { border-top: 1px solid #cfdadd; padding: 8px 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+#message { text-align: center; padding: 8px; }
+@media (max-width: 700px) { main { grid-template-columns: 1fr; } }

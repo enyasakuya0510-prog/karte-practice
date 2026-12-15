@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>動物病院カルテ（学習用）</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>動物病院カルテ</h1>
+    <p>学習用です。架空のデータだけを入力してください。</p>
+  </header>
+
+  <main>
+    <section class="list" aria-labelledby="list-title">
+      <h2 id="list-title">患者一覧</h2>
+      <label>検索（名前・飼い主・種類）<input type="search" id="search"></label>
+      <ul id="patients"></ul>
+
+      <details>
+        <summary>患者を追加する</summary>
+        <form id="patient-form">
+          <label>動物の名前<input name="name" required></label>
+          <label>種類<input name="species" required placeholder="犬、猫、うさぎ など"></label>
+          <label>飼い主の名前（架空）<input name="owner" required></label>
+          <button>追加する</button>
+        </form>
+      </details>
+    </section>
+
+    <section class="chart" aria-labelledby="chart-title">
+      <h2 id="chart-title">カルテ</h2>
+      <p id="empty">患者を選ぶと、カルテが表示されます。</p>
+      <div id="chart" hidden>
+        <p id="patient-info"></p>
+        <form id="record-form">
+          <label>診察日<input type="date" name="date" required></label>
+          <label>体重（kg）<input type="number" name="weight" min="0.01" step="0.01"></label>
+          <label>症状<input name="symptom" required></label>
+          <label>メモ<textarea name="memo" rows="3"></textarea></label>
+          <button>記録する</button>
+        </form>
+        <h3>これまでの記録</h3>
+        <ol id="records"></ol>
+      </div>
+    </section>
+  </main>
+
+  <p id="message" role="status"></p>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
